@@ -142,6 +142,12 @@ Event-driven and webhook contracts.
 
 - [Linnex Io Webhooks](https://apis.io/asyncapis/linnex-io/linnex-io-webhooks/)
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [Linnex MCP Server](https://apis.io/servers/linnex-io/linnex-mcp-server/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -231,23 +237,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 67.2** — exemplar · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 59.3** — strong · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
-| Contract quality | 61.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 56.7 |
-| Developer ergonomics | 59.8 |
-| Access clarity | 32.3 |
+| Contract quality | 58.6 |
+| Contract governance | 22.0 |
+| Operational transparency | 59.5 |
+| Developer ergonomics | 55.2 |
+| Access clarity | 34.0 |
 
-**Agent readiness 64.7** — agent-native
+**Agent readiness 57.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
